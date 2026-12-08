@@ -1,0 +1,11 @@
+[SddmGreeterTheme]
+Name=Crimson
+Description=Minimal dark SDDM theme with red accents
+Author=The3ePe1r
+License=MIT
+Type=sddm-theme
+Version=1.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=Crimson
+Theme-API=2.0
